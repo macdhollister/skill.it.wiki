@@ -1,7 +1,6 @@
 # Frontend: 
 * Bulma (styling) 
-* Marko (templates) 
-* Lasso (module bundler)
+* EJS (templates) 
 * jQuery 
  
 # Backend:
