@@ -5,8 +5,11 @@
  
 # Backend:
 * Express (routing) 
-* mySql 
+* MySQL
 * JWT (authentication) 
-* Knex.js (ORM) 
+* Sequelize (ORM) 
 * bcrypt (password hashing) 
-* Passport (?)
+* Passport
+
+# Stretch Goals:
+* Socket.io (real-time chat)
